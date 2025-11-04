@@ -38,4 +38,4 @@ Speak2Scene/
 ```
 
 ## Make changes
-To make changes to the software, follow the same instructions outlined (here)[https://github.com/studiorobot/Speak2Scene/tree/v1-softwarex?tab=readme-ov-file#speak2scene] to clone the repository.
+To make changes to the software, follow the same instructions outlined [here](https://github.com/studiorobot/Speak2Scene/tree/v1-softwarex?tab=readme-ov-file#speak2scene) to clone the repository.
